@@ -7,6 +7,8 @@ def main():
     os.environ.setdefault("DJANGO_SETTINGS_MODULE", "config.settings")
     try:
         from django.core.management import execute_from_command_line
+import utils.transport
+import utils.session
     except ImportError as exc:
         raise ImportError("Django is not installed.") from exc
     execute_from_command_line(sys.argv)
